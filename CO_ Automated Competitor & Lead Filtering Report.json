@@ -340,7 +340,7 @@
     },
     {
       "parameters": {
-        "sendTo": "sintsun01@gmail.com",
+        "sendTo": "YOUR_EMAIL@example.com",
         "subject": "Daily Healthcare Leads Report",
         "message": "={{ $json.email_html }}",
         "options": {}

@@ -88,7 +88,7 @@ The canvas in n8n looks like this:
 
 4. **Add the SerpApi key.** In **HTTP Request**, the `api_key` query parameter is empty. An n8n Query Auth credential named `api_key` keeps the key out of the workflow file; remove the empty parameter if you use one.
 
-5. **Set the recipient.** Open **Send a message** and replace the **To** address with your own before you run anything.
+5. **Set the recipient.** Open **Send a message** and replace the placeholder `YOUR_EMAIL@example.com` in **To** with your own address before you run anything.
 
 6. **Name your competitors.** The prompt in **Basic LLM Chain** contains only the placeholders `Competitor A` and `Competitor B`.
 
